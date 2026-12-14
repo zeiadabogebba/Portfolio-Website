@@ -215,18 +215,18 @@ const PROJECTS = [
     card: {
       kicker: 'Client project · MIU ECE department',
       badge: '88 automated tests',
-      summary: 'Lab booking portal for MIU\'s Electronics and Communication Engineering department: 8 labs, 80 workstations with QR codes and 609 instruments, with booking rules, QR check-in, no-show strikes and an admin console.',
+      summary: 'Lab booking portal for MIU\'s Electronics and Communication Engineering department (still under review before MIU puts it into use): 8 labs, 80 workstations with QR codes and 609 instruments, with booking rules, QR check-in, no-show strikes and an admin console.',
       tags: ['Laravel 11', 'PHP 8.2', 'Alpine.js', 'Tailwind CSS', 'Filament', 'Reverb'],
     },
     title: 'ECE Labs Portal',
     tagline: 'Lab management and booking system for MIU\'s ECE department',
     course: 'Client project · ECE department, Misr International University',
-    badge: 'Built for the MIU ECE department',
+    badge: 'Built for the MIU ECE department (still under review before MIU puts it into use)',
     badge2: 'Built with Karim Wael',
     hero: 'assets/projects/ecelabs/hero.webp',
     gallery: [],
     overview: [
-      'The ECE Labs Portal is the lab booking site for the Electronics and Communication Engineering department at Misr International University. Students book lab workstations and bench instruments and check in by scanning the QR code printed on the workstation, and the system enforces the department\'s fairness and attendance rules. Lab admins approve requests and manage workstations, instruments, timetable blackouts, users and student groups.',
+      'The ECE Labs Portal is the lab booking site for the Electronics and Communication Engineering department at Misr International University (still under review before MIU puts it into use). Students book lab workstations and bench instruments and check in by scanning the QR code printed on the workstation, and the system enforces the department\'s fairness and attendance rules. Lab admins approve requests and manage workstations, instruments, timetable blackouts, users and student groups.',
       'It covers 8 bookable rooms (6 labs and 2 equipment stores), 80 workstations and 609 asset-tagged instruments imported from the department\'s real inventory. I built the whole frontend from scratch on top of the existing backend, added self-registration and Google sign-in, and merged a colleague\'s branch with the real lab data into the main project.',
     ],
     highlights: [
