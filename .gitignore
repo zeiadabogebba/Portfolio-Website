@@ -11,3 +11,6 @@ desktop.ini
 # Logs and dependencies (none are needed to run the site)
 node_modules/
 *.log
+
+.vercel
+.env*
