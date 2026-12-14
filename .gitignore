@@ -1,0 +1,13 @@
+# Local tool settings
+.claude/
+.impeccable/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Logs and dependencies (none are needed to run the site)
+node_modules/
+*.log
