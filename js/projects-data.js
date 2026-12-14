@@ -408,6 +408,7 @@ const PROJECTS = [
     tagline: 'Full-stack tourism booking site, deployed to production',
     course: 'Web Application Programming (SWE230) · Spring 2026',
     badge: 'Deployed on Render over HTTPS',
+    badge2: 'Built by a team of five',
     hero: 'assets/projects/BTP/beyondThePyramidsHero.webp',
     gallery: [
       { src: 'assets/projects/BTP/beyondThePyramidsHero.webp', caption: 'Landing page' },
@@ -426,7 +427,7 @@ const PROJECTS = [
       { src: 'assets/projects/BTP/BTP-DarkMode.webp', caption: 'Dark mode' },
     ],
     overview: [
-      'Beyond the Pyramids is a tourism site for Egypt where visitors book day trips, week-long packages and single-attraction tickets. I built all of it: database models, REST API, server-rendered views, client-side behaviour and cloud deployment.',
+      'Beyond the Pyramids is a tourism site for Egypt where visitors book day trips, week-long packages and single-attraction tickets. A team of five built it, covering database models, a REST API, server-rendered views, client-side behaviour and cloud deployment.',
       'Tourists browse packages, plan a custom itinerary with the Trip Architect wizard, and book in three steps, with live weather and currency conversion on the summary. Admins get a dashboard with KPIs, package management, user management, booking status changes, a support-ticket inbox and analytics.',
     ],
     highlights: [
