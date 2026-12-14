@@ -1,6 +1,6 @@
 # Zeiad Abogebba: portfolio
 
-My personal portfolio site. It shows 21 projects: client websites, full-stack apps and PWAs, a hackathon build, embedded hardware, and university coursework. There is no framework, build step or bundler, just plain HTML, Tailwind CSS from the CDN, and vanilla JavaScript, with all project content in one data file.
+My personal portfolio site. It shows 21 projects: client websites, full-stack apps and PWAs, a hackathon build, embedded hardware, and university coursework. There is no framework or bundler, just plain HTML, Tailwind CSS and vanilla JavaScript, with all project content in one data file. The compiled Tailwind file is committed, so hosting needs no build step.
 
 ## What it is
 
@@ -25,24 +25,29 @@ My personal portfolio site. It shows 21 projects: client websites, full-stack ap
 | Layer | Choice |
 |---|---|
 | Markup | Plain HTML5: `index.html` and `project.html` |
-| Styling | Tailwind CSS (CDN) for utilities with shared design tokens in `js/tw-config.js`, plus a hand-written `css/style.css` for the dot grid, card decks, lightbox, menu and motion |
+| Styling | Tailwind CSS v3, compiled once into `css/tailwind.css` from the theme in `tailwind.config.js`, plus a hand-written `css/style.css` for the dot grid, card decks, lightbox, menu and motion |
 | Logic | Vanilla JavaScript, with no framework, bundler or dependencies |
 | Data | `js/projects-data.js`: one `PROJECTS` array holds every project |
-| Hosting | Any static host. Nothing to build and nothing to run on a server |
+| Hosting | Vercel, with cache headers in `vercel.json`. Any static host works: nothing to build and nothing to run on a server |
 
 ## Structure
 
 ```
 ├── index.html              the one-page site: hero, about, experience, work, projects, certs, skills, contact
 ├── project.html            shared shell for every project detail page
-├── css/style.css           dot grid, card decks, lightbox, mobile menu, motion + reduced-motion rules
+├── 404.html                page shown for links that don't exist
+├── tailwind.config.js      Tailwind theme (colours, fonts, easing) and the files it scans
+├── vercel.json             cache and security headers for Vercel
+├── css/
+│   ├── style.css           dot grid, card decks, lightbox, mobile menu, motion + reduced-motion rules
+│   ├── tailwind.input.css  Tailwind entry file
+│   └── tailwind.css        compiled Tailwind output (committed)
 ├── js/
-│   ├── tw-config.js        Tailwind theme tokens (colours, fonts, easing) shared by both pages
 │   ├── ui.js               shared: scroll reveal and the lightbox
 │   ├── main.js             homepage: client work, the project deck, active nav, mobile menu, copy email
 │   ├── project.js          renders a project detail page and its screenshot deck from projects-data.js
 │   └── projects-data.js    the PROJECTS array: every project's content lives here
-└── assets/                 screenshots (WebP), project videos, certificates, résumé PDF, favicon
+└── assets/                 screenshots (WebP), project videos, certificates, résumé PDF, favicon, link preview image
 ```
 
 ## Adding or editing a project
@@ -76,9 +81,19 @@ Every project is one object in the `PROJECTS` array in `js/projects-data.js`. Co
 
 The homepage client work and the project deck are generated from this array (every entry with a `card`, split by `work: true`), in the same order, so there is nothing else to keep in sync. Screenshots are stored as WebP, capped at 1920 px wide.
 
+## Changing styles
+
+After adding or changing Tailwind classes in the HTML or JS, rebuild the CSS and commit the result:
+
+```bash
+npx tailwindcss@3 -i css/tailwind.input.css -o css/tailwind.css --minify
+```
+
+Edits to `css/style.css` and content edits in `js/projects-data.js` need no rebuild, unless they add new Tailwind classes.
+
 ## Running locally
 
-There is no build step. Serve the folder statically:
+Serve the folder statically:
 
 ```bash
 npx serve .

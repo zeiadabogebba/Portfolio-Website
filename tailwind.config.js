@@ -1,10 +1,11 @@
-/* =====================================================================
-   Shared Tailwind (CDN) theme. Loaded right after the Tailwind CDN script
-   on both pages. One accent (amber) on cool navy neutrals; text greys come
-   from Tailwind's slate scale so every neutral shares one hue.
-   ===================================================================== */
-tailwind.config = {
+/* Tailwind theme for the site. One accent (amber) on cool navy neutrals;
+   text greys come from Tailwind's slate scale so every neutral shares one hue.
+   The compiled output, css/tailwind.css, is committed, so hosting needs no build.
+   Rebuild it after adding or changing Tailwind classes:
+     npx tailwindcss@3 -i css/tailwind.input.css -o css/tailwind.css --minify */
+module.exports = {
   darkMode: 'class',
+  content: ['./index.html', './project.html', './404.html', './js/**/*.js'],
   theme: {
     extend: {
       colors: {
