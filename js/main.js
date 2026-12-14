@@ -617,7 +617,10 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
   ];
 
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const rows = [CERTS.slice(0, 4), CERTS.slice(4, 8), CERTS.slice(8, 12)];
+  // four badges per rail on wider screens; two on phones so every badge hangs from a rail and stays in view
+  const perRail = window.matchMedia('(min-width: 768px)').matches ? 4 : 2;
+  const rows = [];
+  for (let i = 0; i < CERTS.length; i += perRail) rows.push(CERTS.slice(i, i + perRail));
   const allRails = [];
 
   rows.forEach((group) => {
