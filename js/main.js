@@ -225,7 +225,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
     const liveNote = document.createElement('span');
     liveNote.className = 'sr-only';
     liveNote.setAttribute('aria-live', 'polite');
-    liveNote.textContent = `${n} projects. Scroll, drag, click or press the arrow keys to flip through them.`;
+    liveNote.textContent = `${n} projects. Scroll, drag or press the arrow keys to flip through them. Click a card or press Enter to open it.`;
     root.appendChild(liveNote);
 
     const cardEls = [];
@@ -445,11 +445,23 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
     root.addEventListener('pointerup', onUp);
     root.addEventListener('pointercancel', onUp);
 
-    root.addEventListener('click', () => {
-      if (!dragged) step(1);
+    const openProject = (proj) => {
+      if (proj) window.location.href = `project.html?id=${encodeURIComponent(proj.id)}`;
+    };
+
+    // a tap/click on a card opens that project; a drag only flips the deck
+    root.addEventListener('click', (e) => {
+      if (dragged) return;
+      const card = e.target.closest('.td-card');
+      const j = card ? cardEls.indexOf(card) : -1;
+      if (j >= 0 && !Number.isNaN(slotK[j])) openProject(projects[wrap(slotK[j], n)]);
+      else step(1);
     });
     root.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ' || e.key === 'Enter') {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        openProject(projects[wrap(Math.round(target), n)]);
+      } else if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') {
         e.preventDefault();
         step(1);
       } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
