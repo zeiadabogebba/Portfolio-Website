@@ -527,6 +527,14 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
   const CERTS = [
     {
+      issuer: 'NVIDIA',
+      title: 'NVIDIA-Certified Associate: Generative AI LLMs',
+      date: 'Dec 2026',
+      details: 'Proctored NVIDIA certification exam covering LLM foundations, data preparation, deployment and monitoring, and evaluation and responsible AI. Valid through Dec 2028. Credential ID: 204492236.',
+      imgs: ['assets/certs/nvidia-genai-llms.webp'],
+      captions: ['NVIDIA-Certified Associate: Generative AI LLMs'],
+    },
+    {
       issuer: 'NASA Space Apps Cairo',
       title: 'Space Apps Hackathon: Galactic Problem Solver',
       date: 'Nov 2026',
