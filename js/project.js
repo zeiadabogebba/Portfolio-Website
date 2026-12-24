@@ -39,11 +39,16 @@
         Visit live site
         <span class="material-symbols-outlined text-[17px]" aria-hidden="true">open_in_new</span>
       </a>`,
-    p.github && `
+    // repos: several repositories, each with its own label; otherwise one github link
+    ...(p.repos && p.repos.length ? p.repos.map((r) => `
+      <a class="${btnSecondary}" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">
+        <span class="material-symbols-outlined text-[17px] text-accent" aria-hidden="true">code</span>
+        ${esc(r.label)}
+      </a>`) : [p.github && `
       <a class="${btnSecondary}" href="${esc(p.github)}" target="_blank" rel="noopener noreferrer">
         <span class="material-symbols-outlined text-[17px] text-accent" aria-hidden="true">code</span>
         Source on GitHub
-      </a>`,
+      </a>`]),
     p.paper && `
       <a class="${btnSecondary}" href="${esc(p.paper)}" target="_blank" rel="noopener">
         <span class="material-symbols-outlined text-[17px] text-accent" aria-hidden="true">description</span>
