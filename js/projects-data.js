@@ -686,17 +686,18 @@ const PROJECTS = [
     card: {
       kicker: 'Artificial Intelligence course',
       badge: '7th on Kaggle',
-      summary: 'Predicts whether a university student will drop out, stay enrolled or graduate. Messy data cleaned by hand, a genetic algorithm that picked 19 of 40 features, KNN, a Decision Tree and an MLP compared, and an averaged model that placed 7th of 30+ teams in the class Kaggle competition.',
+      summary: 'Predicts whether a university student will drop out, stay enrolled or graduate. Messy data cleaned by hand, a genetic algorithm that picked 19 of 40 features, KNN, a Decision Tree and an MLP compared, and an averaged model that placed 7th of 39 teams in the class Kaggle competition, tied with 6th.',
       tags: ['Python', 'scikit-learn', 'TensorFlow', 'Genetic algorithm', 'Kaggle'],
     },
     title: 'Student Dropout and Academic Success Prediction',
     tagline: 'A three-class classifier, from messy data to a Kaggle leaderboard',
     course: 'Artificial Intelligence (CSC340) · Fall 2026',
-    badge: '7th of 30+ teams on Kaggle (tied for 6th)',
+    badge: '7th of 39 teams on Kaggle (tied with 6th)',
     badge2: 'Built by a team of five',
     hero: 'assets/projects/student-success/ga-progress.webp',
     gallery: [
       { src: 'assets/projects/student-success/ga-progress.webp', caption: 'The genetic algorithm: best and average accuracy per generation' },
+      { src: 'assets/projects/student-success/kaggle-leaderboard.webp', caption: 'Final private Kaggle leaderboard: Team 32 in 7th, level with 6th on 0.79411 (other teams\' names blurred)' },
       { src: 'assets/projects/student-success/confusion-matrices.webp', caption: 'Confusion matrices of KNN, the Decision Tree and the MLP on the test part' },
       { src: 'assets/projects/student-success/tree-importance.webp', caption: 'Most important features in the tuned tree' },
       { src: 'assets/projects/student-success/correlations.webp', caption: 'Strongest correlations with graduating, new features in orange' },
@@ -710,7 +711,7 @@ const PROJECTS = [
     ],
     overview: [
       'The course gave every team the same dataset of 3,539 university students with 36 features, from grades and units passed each semester to tuition fees, scholarships and the economy at the time, and asked for a model that predicts whether each student drops out, stays enrolled or graduates. Half the students graduated and only 18% were still enrolled, so a model that always says "Graduate" already scores 49.9%.',
-      'Phase 1 was understanding and cleaning the data. Phase 2 was choosing features with a genetic algorithm, then training, tuning and comparing KNN, a Decision Tree and an MLP. Alongside the report, the teams competed on a private Kaggle leaderboard over 885 unlabelled students, where our averaged model placed 7th of more than 30 teams, tied for 6th.',
+      'Phase 1 was understanding and cleaning the data. Phase 2 was choosing features with a genetic algorithm, then training, tuning and comparing KNN, a Decision Tree and an MLP. Alongside the report, the teams competed on a private Kaggle leaderboard over 885 unlabelled students, where our averaged model placed 7th of 39 teams with a private score of 0.79411, the same score as the 6th team.',
     ],
     storyBeats: [
       { label: 'Phase 1: understanding the data', text: 'Sanity checks against the column dictionary, class balance, missing values and the columns most related to the outcome, with a stratified 70/15/15 split made before any cleaning.' },
@@ -739,7 +740,7 @@ const PROJECTS = [
     ],
     stack: ['Python', 'pandas', 'scikit-learn', 'TensorFlow', 'Keras Tuner', 'seaborn', 'Jupyter', 'Kaggle'],
     stats: [
-      { value: '7th', label: 'of 30+ teams on Kaggle' },
+      { value: '7th', label: 'of 39 teams on Kaggle' },
       { value: '80.0%', label: 'MLP test accuracy' },
       { value: '19 / 40', label: 'features kept by the GA' },
       { value: '3,539', label: 'students in the data' },
