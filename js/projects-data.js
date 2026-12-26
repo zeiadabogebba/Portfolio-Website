@@ -687,6 +687,7 @@ const PROJECTS = [
       { value: '19 / 40', label: 'features kept by the GA' },
       { value: '3,539', label: 'students in the data' },
     ],
+    github: 'https://github.com/zeiadabogebba/StudentSuccessPrediction-AIProject',
   },
   {
     id: 'fluus',
