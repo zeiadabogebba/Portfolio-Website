@@ -107,7 +107,7 @@ const PROJECTS = [
     ],
     stack: ['Node.js', 'Express', 'MongoDB Atlas', 'Mongoose', 'EJS', 'JWT', 'Google OAuth', 'Google Sheets API', 'Google Drive API', 'Brevo', 'Nodemailer', 'Cloudinary', 'Multer', 'Helmet', 'Cloudflare', 'Northflank'],
     stats: [
-      { value: '280+', label: 'active users' },
+      { value: '310+', label: 'accounts' },
       { value: '200+', label: 'confirmed bookings' },
       { value: '~45K', label: 'lines of code' },
       { value: '2', label: 'languages (EN / AR)' },
@@ -123,11 +123,11 @@ const PROJECTS = [
       kicker: 'Client project · Online store',
       badge: 'Live',
       imagePos: 'center',
-      summary: 'The online store of Dott, an Egyptian streetwear brand. Garments hang on a clothes rail you swipe through, a size finder explains its pick, customers upload their own prints, and checkout takes a deposit, the full amount or cash on delivery. The owners run all of it from the admin panel, down to the courier\'s Excel file. 55+ orders so far.',
+      summary: 'The online store of Dott, an Egyptian streetwear brand. Garments hang on a clothes rail you swipe through, a size finder explains its pick, customers upload their own prints, and checkout takes a deposit, the full amount or cash on delivery. The owners run all of it from the admin panel, down to the courier\'s Excel file. 65+ orders so far.',
       tags: ['Node.js', 'Express 5', 'MySQL', 'Cloudinary', 'ONNX Runtime', 'Northflank'],
     },
     title: 'Dott',
-    tagline: 'Online store for an Egyptian streetwear brand, with 55+ orders so far',
+    tagline: 'Online store for an Egyptian streetwear brand, with 65+ orders so far',
     course: 'Client project · Dott, a clothing brand',
     badge: 'Live at dott-everydetailmatters.com',
     badge2: 'Freelance project with Ali Ashraf, maintained by both of us',
@@ -166,7 +166,7 @@ const PROJECTS = [
     ],
     overview: [
       'Dott is an Egyptian streetwear brand that makes heavyweight cotton hoodies and tees. On the store, customers swipe along a rail of garments, find their size, put their own print on a piece and check out in one dialog without making an account. The site is in English and Egyptian Arabic.',
-      'The owners run the shop from the admin panel: payments, orders, the courier file, products, stock per colour and size, size charts, deposits, delivery areas, promo codes, and every text and image on the site. None of it needs a developer. The store has taken more than 55 orders so far, and the owners say sales have gone up since it launched.',
+      'The owners run the shop from the admin panel: payments, orders, the courier file, products, stock per colour and size, size charts, deposits, delivery areas, promo codes, and every text and image on the site. None of it needs a developer. The store has taken more than 65 orders so far, and the owners say sales have gone up since it launched.',
     ],
     highlights: [
       { title: 'A clothes rail on the home page', short: 'Every piece hangs on a rail you swipe through, and turns to face you when tapped.', text: 'The home page hangs every product colour on a rail instead of showing a grid. Pieces hang side-on; tap one and it turns to face you, tap again for a quick look with sizes and add to cart, or flip it to see the back. The rail goes round forever (the pieces hang several times over and the view stays on the middle copy), and the script moves it by finger, mouse, wheel or arrow keys. Without JavaScript each piece is a plain link to its product. The owner can switch the home page back to a normal banner from the dashboard.' },
@@ -201,7 +201,7 @@ const PROJECTS = [
     ],
     stack: ['Node.js', 'Express 5', 'MySQL 8', 'Sequelize', 'EJS', 'JWT', 'bcrypt', 'Multer', 'sharp (WebP)', 'ONNX Runtime (ISNet)', 'Cloudinary', 'Helmet (CSP)', 'Cloudflare', 'Northflank'],
     stats: [
-      { value: '55+', label: 'orders so far' },
+      { value: '65+', label: 'orders so far' },
       { value: '~11K', label: 'lines of code' },
       { value: '2', label: 'languages (EN / AR)' },
       { value: '15', label: 'data models' },
